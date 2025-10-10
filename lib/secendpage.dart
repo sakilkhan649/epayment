@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 class Secondpage extends StatefulWidget {
+
   final List<Map<String, dynamic>> data;
 
   Secondpage({super.key, required this.data});
@@ -10,6 +12,7 @@ class Secondpage extends StatefulWidget {
 }
 
 class _SecondpageState extends State<Secondpage> {
+
   int _isSelect = 0;
 
   @override
@@ -28,7 +31,7 @@ class _SecondpageState extends State<Secondpage> {
         ],
       ),
       body: Padding(
-        padding: EdgeInsets.all(8.0),
+        padding: EdgeInsets.all(12),
         child: Column(
           children: [
             Card(
@@ -194,7 +197,7 @@ class _SecondpageState extends State<Secondpage> {
                   final item = widget.data[index];
                   return Card(
                     color: Colors.white,
-                    margin: EdgeInsets.symmetric(vertical: 6, horizontal: 4),
+                    //margin: EdgeInsets.symmetric(vertical: 10),
                     elevation: 8,
                     child: ListTile(
                       leading: CircleAvatar(

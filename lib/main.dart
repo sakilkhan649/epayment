@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:transfer/controller.dart';
 import 'package:transfer/secendpage.dart';
+import 'package:get/get.dart';
 
 void main() {
   runApp(MyApp());
@@ -10,7 +12,7 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(home: HomePage(), debugShowCheckedModeBanner: false);
+    return GetMaterialApp(home: HomePage(), debugShowCheckedModeBanner: false);
   }
 }
 
@@ -22,198 +24,11 @@ class HomePage extends StatefulWidget {
 }
 
 class _HomepageState extends State<HomePage> {
+
   int _currentIndex = 0;
 
-  final List<Widget> _page = [HomePage()];
+ Controller obj=Get.put(Controller());
 
-  final List<Map<String, dynamic>> mylist = [
-    {
-      "name": "Karim Mia",
-      "date": "15 Mar 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+88.00",
-    },
-    {
-      "name": "Alamin Sarkar",
-      "date": "05 Jan 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+484.5",
-    },
-    {
-      "name": "Rahim Uddin",
-      "date": "10 Feb 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+988.0",
-    },
-    {
-      "name": "Karim Mia",
-      "date": "15 Mar 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+88.00",
-    },
-    {
-      "name": "Alamin Sarkar",
-      "date": "05 Jan 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+484.5",
-    },
-    {
-      "name": "Rahim Uddin",
-      "date": "10 Feb 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+988.0",
-    },
-    {
-      "name": "Karim Mia",
-      "date": "15 Mar 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+88.00",
-    },
-    {
-      "name": "Alamin Sarkar",
-      "date": "05 Jan 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+484.5",
-    },
-    {
-      "name": "Rahim Uddin",
-      "date": "10 Feb 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+988.0",
-    },
-    {
-      "name": "Karim Mia",
-      "date": "15 Mar 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+88.00",
-    },
-    {
-      "name": "Alamin Sarkar",
-      "date": "05 Jan 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+484.5",
-    },
-    {
-      "name": "Rahim Uddin",
-      "date": "10 Feb 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+988.0",
-    },
-    {
-      "name": "Karim Mia",
-      "date": "15 Mar 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+88.00",
-    },
-    {
-      "name": "Alamin Sarkar",
-      "date": "05 Jan 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+484.5",
-    },
-    {
-      "name": "Rahim Uddin",
-      "date": "10 Feb 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+988.0",
-    },
-    {
-      "name": "Karim Mia",
-      "date": "15 Mar 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+88.00",
-    },
-    {
-      "name": "Alamin Sarkar",
-      "date": "05 Jan 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+484.5",
-    },
-    {
-      "name": "Rahim Uddin",
-      "date": "10 Feb 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+988.0",
-    },
-    {
-      "name": "Karim Mia",
-      "date": "15 Mar 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+88.00",
-    },
-    {
-      "name": "Alamin Sarkar",
-      "date": "05 Jan 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+484.5",
-    },
-    {
-      "name": "Rahim Uddin",
-      "date": "10 Feb 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+988.0",
-    },
-    {
-      "name": "Karim Mia",
-      "date": "15 Mar 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+88.00",
-    },
-    {
-      "name": "Alamin Sarkar",
-      "date": "05 Jan 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+484.5",
-    },
-    {
-      "name": "Rahim Uddin",
-      "date": "10 Feb 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+988.0",
-    },
-    {
-      "name": "Karim Mia",
-      "date": "15 Mar 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+88.00",
-    },
-    {
-      "name": "Alamin Sarkar",
-      "date": "05 Jan 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+484.5",
-    },
-    {
-      "name": "Rahim Uddin",
-      "date": "10 Feb 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+988.0",
-    },
-    {
-      "name": "Karim Mia",
-      "date": "15 Mar 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+88.00",
-    },
-    {
-      "name": "Alamin Sarkar",
-      "date": "05 Jan 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+484.5",
-    },
-    {
-      "name": "Rahim Uddin",
-      "date": "10 Feb 2024",
-      "image": "images/sakil_pic.jpeg",
-      "amount": "+988.0",
-    },
-  ];
-
-  MysnacBar(context, msg) {
-    return ScaffoldMessenger.of(
-      context,
-    ).showSnackBar(SnackBar(content: Text(msg)));
-  }
 
   @override
   Widget build(BuildContext context) {
@@ -235,7 +50,7 @@ class _HomepageState extends State<HomePage> {
         child: ListView(
           children: [
             DrawerHeader(
-              padding: EdgeInsets.all(0),
+              padding: EdgeInsets.all(1),
               child: UserAccountsDrawerHeader(
                 accountName: Text(
                   "Md:Sakil Hossion",
@@ -274,7 +89,7 @@ class _HomepageState extends State<HomePage> {
 
       //=====================================
       body: Padding(
-        padding: EdgeInsets.all(10),
+        padding: EdgeInsets.all(12),
         child: Column(
           children: [
             Row(
@@ -411,7 +226,7 @@ class _HomepageState extends State<HomePage> {
                 Expanded(
                   child: GestureDetector(
                     onTap: () {
-                      MysnacBar(context, "I am home");
+
                     },
                     child: Column(
                       children: [
@@ -420,7 +235,7 @@ class _HomepageState extends State<HomePage> {
                           shadowColor: Colors.grey,
                           child: Container(
                             alignment: Alignment.center,
-                            height: 55,
+                            height: 50,
                             decoration: BoxDecoration(
                               borderRadius: BorderRadius.all(
                                 Radius.circular(10),
@@ -452,7 +267,7 @@ class _HomepageState extends State<HomePage> {
                         shadowColor: Colors.grey,
                         child: Container(
                           alignment: Alignment.center,
-                          height: 55,
+                          height: 50,
                           decoration: BoxDecoration(
                             borderRadius: BorderRadius.all(Radius.circular(10)),
                           ),
@@ -481,7 +296,7 @@ class _HomepageState extends State<HomePage> {
                         shadowColor: Colors.grey,
                         child: Container(
                           alignment: Alignment.center,
-                          height: 55,
+                          height: 50,
                           decoration: BoxDecoration(
                             borderRadius: BorderRadius.all(Radius.circular(10)),
                           ),
@@ -556,44 +371,40 @@ class _HomepageState extends State<HomePage> {
             //==============================================================================
             Expanded(
               child: ListView.builder(
-                itemCount: mylist.length,
+                itemCount: obj.mylist.length,
                 itemBuilder: (context, index) {
-                  final item = mylist[index];
+                  final item = obj.mylist[index];
                   return Card(
                     color: Colors.white,
-                    margin: EdgeInsets.symmetric(vertical: 6, horizontal: 4),
+                   // margin: EdgeInsets.symmetric(vertical: 10, horizontal: 8),
                     elevation: 8,
                     shadowColor: Colors.white,
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(8),
                     ),
-                    child: SizedBox(
-                      height: 60,
-
-                      child: ListTile(
-                        contentPadding: EdgeInsets.symmetric(horizontal: 8),
-                        leading: CircleAvatar(
-                          radius: 20,
-                          backgroundImage: AssetImage(item["image"]),
+                    child: ListTile(
+                      contentPadding: EdgeInsets.symmetric(horizontal: 8),
+                      leading: CircleAvatar(
+                        radius: 20,
+                        backgroundImage: AssetImage(item["image"]),
+                      ),
+                      title: Text(
+                        item["name"],
+                        style: TextStyle(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w600,
                         ),
-                        title: Text(
-                          item["name"],
-                          style: TextStyle(
-                            fontSize: 12,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
-                        subtitle: Text(
-                          item["date"],
-                          style: TextStyle(fontSize: 10, color: Colors.black),
-                        ),
-                        trailing: Text(
-                          item["amount"],
-                          style: TextStyle(
-                            fontSize: 11,
-                            fontWeight: FontWeight.bold,
-                            color: Colors.black,
-                          ),
+                      ),
+                      subtitle: Text(
+                        item["date"],
+                        style: TextStyle(fontSize: 10, color: Colors.black),
+                      ),
+                      trailing: Text(
+                        item["amount"],
+                        style: TextStyle(
+                          fontSize: 11,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.black,
                         ),
                       ),
                     ),
@@ -634,19 +445,28 @@ class _HomepageState extends State<HomePage> {
         ],
         onTap: (index) {
           if (index == 0) {
-            MysnacBar(context, "I am home");
-          }
-          if (index == 1) {
-            MysnacBar(context, "I am home");
-          }
-          if (index == 2) {
-            Navigator.push(
-              context,
-              MaterialPageRoute(builder: (context) => Secondpage(data: mylist)),
+            Get.snackbar("Hi", "I am home",
+              backgroundColor: Colors.white,
+              snackPosition: SnackPosition.BOTTOM,
+              margin: EdgeInsets.symmetric(horizontal: 5,vertical: 10),
             );
           }
+          if (index == 1) {
+            Get.snackbar("Hi", "I am Card",
+              backgroundColor: Colors.white,
+              snackPosition: SnackPosition.BOTTOM,
+              margin: EdgeInsets.symmetric(horizontal: 5,vertical: 10),
+            );
+          }
+          if (index == 2) {
+            Get.to(Secondpage(data: obj.mylist));
+          }
           if (index == 3) {
-            MysnacBar(context, "I am home");
+            Get.snackbar("Hi", "I am profile",
+              snackPosition: SnackPosition.BOTTOM,
+              backgroundColor: Colors.white,
+              margin: EdgeInsets.symmetric(horizontal: 20,vertical: 20),
+            );
           }
         },
       ),
