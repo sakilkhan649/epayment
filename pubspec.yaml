@@ -70,6 +70,7 @@ flutter:
   assets:
     - images/sakil_poto.jpeg
     - images/sakil_pic.jpeg
+    - images/icon_sim.png
     - assets/logo.png
 
 
